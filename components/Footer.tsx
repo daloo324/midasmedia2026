@@ -53,6 +53,11 @@ export function Footer() {
           <p>Consistent content, stronger brands.</p>
           <p>Gaborone, {new Date().getFullYear()}</p>
         </div>
+
+        {/* Legal line: ties the trading name to the registered company (Meta and other verifiers check this) */}
+        <p className="border-t border-cream/15 py-5 text-[13px] text-cream/70">
+          Midas Media Solutions is a trading name of Flynn Kagiso Holdings (Pty) Ltd.
+        </p>
       </div>
     </footer>
   );
