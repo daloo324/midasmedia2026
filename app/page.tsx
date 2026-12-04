@@ -244,7 +244,11 @@ export default function Home() {
                   </Link>
                 ))}
               </nav>
-              <p>Midas Media Solutions · Gaborone, Botswana · {new Date().getFullYear()}</p>
+              <p>
+                Midas Media Solutions · Gaborone, Botswana · {new Date().getFullYear()}
+                <br />
+                <small>Midas Media Solutions is a trading name of Flynn Kagiso Holdings (Pty) Ltd.</small>
+              </p>
             </footer>
           </div>
         </section>
