@@ -1,5 +1,8 @@
 import type { MetadataRoute } from "next";
 
+// Built once as a plain file, so it works on the static (FTP) host.
+export const dynamic = "force-static";
+
 const siteUrl = "https://midasmedia.co.bw";
 
 // The list of pages Google should find. Add new pages here.
