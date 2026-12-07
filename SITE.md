@@ -58,7 +58,13 @@ The original full-size files have been removed from the website (they were publi
 - **Robots** (`app/robots.ts`): tells search engines they're welcome to visit every page.
 - **Link previews:** the site address (`https://midasmedia.co.bw`) is set in `app/layout.tsx`, so sharing a link on WhatsApp or Facebook shows the marble king poster.
 
+## Publishing (how changes go live)
+- Every change saved to the `main` branch on GitHub publishes itself: GitHub builds the site into plain files and uploads them to the Hostinger hosting (the `public_html` folder for midasmedia.co.bw) over FTP. It takes about 2 minutes. You can watch it, or run it again by hand, under the **Actions** tab on GitHub.
+- The steps are in `.github/workflows/deploy.yml`. The FTP login is kept as three GitHub secrets (Settings > Secrets and variables > Actions): `FTP_SERVER`, `FTP_USERNAME` and `FTP_PASSWORD`. If they're missing, the job stops with a warning and uploads nothing.
+- The site is built as a "static export" (set in `next.config.ts`), so it runs on ordinary web hosting without a server. Because of that, pictures aren't resized by Next.js on the fly, and every page address ends in a slash (e.g. `/about/`).
+
 ## Recent Changes
+- 2026-12-07: Set up automatic publishing. Changes to `main` on GitHub now build the site and upload it to Hostinger over FTP. Switched the site to a static export so it runs on plain hosting.
 - 2026-12-04: Added a legal line to both footers (the homepage's own footer and the footer on every other page): "Midas Media Solutions is a trading name of Flynn Kagiso Holdings (Pty) Ltd." Meta checks that the website shows how the trading name links to the registered company when it verifies the business.
 - 2026-11-15: Brought About, Services, Work and Contact in line with the homepage. Each page now opens in the dark marble hall with its own figure (the marble king on About, the gold leaves on Services, the gilded king on Work, the crest on Contact). Removed the small labels above headings, the 01–04 numbering, the thin outlines and dividers, and the shadows. Buttons now use the same pill style everywhere ("Start on WhatsApp"). Every page closes with the homepage's gold "seal" (press the crest to start on WhatsApp). The footer is a little shorter.
 - 2026-11-15: Rebuilt the homepage as a scroll-driven experience (scroll-craft): a layered marble-hall hero, the "Midas touch" where visitors turn the marble king to gold with their cursor or finger, a sliding work rail, a scroll-scrubbed river of gold, and a crest "seal" close. New pictures and the river video were generated with Magnific. The site-wide menu and footer are hidden on the homepage because it has its own. Checked at desktop, phone and reduced-motion settings.
