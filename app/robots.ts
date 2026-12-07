@@ -1,3 +1,5 @@
+export const dynamic = "force-static";
+
 import type { MetadataRoute } from "next";
 
 // Tells search engines they can visit every page, and where the sitemap is.
