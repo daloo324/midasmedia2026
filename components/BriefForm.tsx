@@ -50,7 +50,7 @@ export function BriefForm() {
         e.preventDefault();
         send("whatsapp");
       }}
-      className="rounded-[2rem] bg-cream p-7 text-navy sm:p-10"
+      className="rounded-[2rem] bg-mist p-7 text-navy sm:p-10"
       noValidate
     >
       <div className="grid gap-5 sm:grid-cols-2">
@@ -76,7 +76,7 @@ export function BriefForm() {
                 onClick={() => toggle(s.title)}
                 aria-pressed={on}
                 className={`min-h-11 rounded-full px-5 text-[15px] font-semibold transition-colors ${
-                  on ? "bg-navy text-gold" : "bg-[#efe6d3] text-navy hover:bg-gold"
+                  on ? "bg-navy text-gold" : "bg-white text-navy hover:bg-gold"
                 }`}
               >
                 {s.title}

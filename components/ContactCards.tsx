@@ -19,7 +19,7 @@ export function ContactCards() {
       label: "Email",
       big: contact.email,
       note: "Send a brief, a question or a rough idea",
-      cls: "bg-navy-soft text-cream hover:bg-[#123d52]",
+      cls: "bg-navy-soft text-starlight hover:bg-[#123d52]",
       bigCls: "text-xl font-bold min-[400px]:text-2xl lg:text-xl xl:text-2xl",
     },
     {
@@ -28,7 +28,7 @@ export function ContactCards() {
       label: "Prefer to talk?",
       big: "Give us a ring",
       note: "Speak to the team directly",
-      cls: "bg-navy-deep text-cream hover:bg-[#03223a]",
+      cls: "bg-navy-deep text-starlight hover:bg-[#03223a]",
       bigCls: "font-display text-3xl",
     },
   ];

@@ -5,10 +5,13 @@
 ## Brand Identity
 - **Personality:** Confident, regal and a bit playful ("old-world authority, new-world attitude"). Built around the Midas myth: everything you touch turns to gold.
 - **Colours:**
-  - Navy `#002333`: the main background
-  - Gold `#C79C51`: highlights, buttons and the diagonal shape in the hero
-  - Cream `#F7F2E8`: light sections and text on navy
-  - Deep gold `#7D5F28` and soft navy `#4A6472`: only where gold or navy text needs to be readable on cream
+  - **Midnight Navy** `#0B1E46`: the main background
+  - **Midas Gold** `#E4BC6A`: highlights, buttons and the diagonal shape in the hero (dark grounds only)
+  - **Silver Mist** `#E9EDF3`: light sections (this replaced the old cream)
+  - **Starlight** `#EEF1F7`: text on navy (this replaced cream as text)
+  - **Gold Ink** `#7D5A1C` and **Slate** `#4A5878`: only where gold or navy text needs to be readable on mist
+  - Also in the kit: **Navy Deep** `#071330` (footers, image wells) and **Navy Soft** `#13285A` (raised panels, the Greek key texture)
+  - This is the "Moonlight" palette from the brand kit (`midas-brand/current/Midas Media/tokens.css`). The old navy/gold/cream set (`#002333` / `#C79C51` / `#F7F2E8`) is retired and must not be reintroduced.
 - **Fonts:**
   - **Greconian** for all headings: your Greek-style brand font (the same one as the "YOUR BRAND PARTNER" banner). The font file lives in `app/fonts/Greconian.ttf`.
   - **Montserrat** for body text, buttons, numbers and contact details (the same font as "MEDIA SOLUTIONS" in the logo). The font file is stored in the project (`app/fonts/Montserrat-Variable.woff2`), so the site doesn't depend on Google Fonts.
@@ -30,7 +33,7 @@
 - **Homepage pictures** (`public/home/`): the marble hall, the king (`bust-marble.webp`) and his gold version (`bust-gold.webp`, made from the same picture so they line up exactly), the gold leaves, and the river video (`river.mp4`, plus a smaller `river-m.mp4` for phones). All generated with Magnific for this page. To swap the king, replace both bust files with images of exactly the same size.
 - **Page header** (`components/PageHeader.tsx`): the top of About, Services, Work and Contact. Pick the figure with `figure="king" | "goldKing" | "leaves" | "crest"`.
 - **Closing block** (`components/ContactCTA.tsx`): the gold "Ready to look like you mean it?" close with the crest seal, at the end of About, Services and Work.
-- **Buttons**: one pill style for the whole site, in `app/globals.css` (`btn btn--gold`, `btn btn--navy`, `btn btn--cream`).
+- **Buttons**: one pill style for the whole site, in `app/globals.css` (`btn btn--gold`, `btn btn--navy`, `btn btn--cream` — the cream button is white/mist-on-navy).
 - **Footer** (`components/Footer.tsx`): the WhatsApp number set very large as the last thing on every page, with the wordmark, a one-line description, email, back-to-top link and page links. Shows on every page except the Brand Health Check.
 - **Homepage work rail**: the pieces live in `workTiles` in `lib/content.ts`. To add a real client project, replace one of the "Client project / Coming soon" entries with its title, category, year and image (instructions are in the file). The four steps in "Gold, every week" come from `steps` in the same file.
 - **PageHeader** (`components/PageHeader.tsx`): the navy banner at the top of the About, Services, Work and Contact pages
@@ -64,6 +67,7 @@ The original full-size files have been removed from the website (they were publi
 - The site is built as a "static export" (set in `next.config.ts`), so it runs on ordinary web hosting without a server. Because of that, pictures aren't resized by Next.js on the fly, and every page address ends in a slash (e.g. `/about/`).
 
 ## Recent Changes
+- 2026-12-11: Moved the whole site onto the current **Moonlight** palette from the brand kit: Midnight Navy `#0B1E46`, Midas Gold `#E4BC6A`, Silver Mist `#E9EDF3` and Starlight `#EEF1F7`. The warm navy/gold/cream set the site launched with was retired by the brand kit on 5 Dec. Also: the footer logo is now the white wordmark (the gold wordmark is not allowed by the guide), the tagline is written "Consistent content. Stronger brands." everywhere, the Work page swatches show the current colours, and the one-off cream tint `#efe6d3` is now white. The Brand Health Check keeps its own separate palette on purpose.
 - 2026-12-07: Set up automatic publishing. Changes to `main` on GitHub now build the site and upload it to Hostinger over FTP. Switched the site to a static export so it runs on plain hosting.
 - 2026-12-04: Added a legal line to both footers (the homepage's own footer and the footer on every other page): "Midas Media Solutions is a trading name of Flynn Kagiso Holdings (Pty) Ltd." Meta checks that the website shows how the trading name links to the registered company when it verifies the business.
 - 2026-11-15: Brought About, Services, Work and Contact in line with the homepage. Each page now opens in the dark marble hall with its own figure (the marble king on About, the gold leaves on Services, the gilded king on Work, the crest on Contact). Removed the small labels above headings, the 01–04 numbering, the thin outlines and dividers, and the shadows. Buttons now use the same pill style everywhere ("Start on WhatsApp"). Every page closes with the homepage's gold "seal" (press the crest to start on WhatsApp). The footer is a little shorter.
@@ -88,7 +92,7 @@ The original full-size files have been removed from the website (they were publi
 ## How to Customize
 - **Change contact details:** edit `lib/contact.ts`
 - **Change the heading font:** replace `app/fonts/Greconian.ttf` and update the font name in `app/layout.tsx`
-- **Change colours:** edit the values at the top of `app/globals.css` (`--navy`, `--gold`, `--cream`)
+- **Change colours:** edit the values at the top of `app/globals.css` (`--navy`, `--gold`, `--mist`, `--starlight`). The homepage keeps its own copy of the same values at the top of `app/home.css`, so change both.
 - **Change service descriptions or process steps:** edit `lib/content.ts`
 - **Change a page's wording:** each page lives in its own folder, e.g. `app/about/page.tsx`
 - **Change the Brand Health Check questions, scores or fix suggestions:** edit `lib/brand-health-check.ts`. Its colours are at the top of `app/brand-health-check/page.tsx`
