@@ -99,7 +99,7 @@ export type WorkTile = {
   year?: string;
   image?: string;
   alt?: string;
-  ground?: "navy" | "gold" | "cream";
+  ground?: "navy" | "gold" | "mist";
   fit?: "cover" | "contain";
   href?: string;
 };

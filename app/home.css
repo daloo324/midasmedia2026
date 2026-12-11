@@ -3,24 +3,24 @@
    the seven scenes. Grounds step from navy to gold, scene by scene, and never blend. */
 
 :root {
-  --sc-canvas: #002333;
-  --sc-surface: #00182a;
-  --sc-ink: #f7f2e8;
-  --sc-ink-soft: #d9d2c3;
-  --sc-accent: #c79c51;
-  --sc-accent-ink: #002333;
+  --sc-canvas: #0b1e46;
+  --sc-surface: #071330;
+  --sc-ink: #eef1f7;
+  --sc-ink-soft: rgba(238, 241, 247, 0.7);
+  --sc-accent: #e4bc6a;
+  --sc-accent-ink: #0b1e46;
   --sc-font-display: var(--font-display), Georgia, serif;
   --sc-font-text: var(--font-body), system-ui, sans-serif;
-  --gold: #c79c51;
-  --gold-deep: #7d5f28;
-  --gold-light: #e2c48a;
-  --navy: #002333;
-  --navy-deep: #00182a;
-  --navy-soft: #0b3245;
-  --cream: #f7f2e8;
+  --gold: #e4bc6a;
+  --gold-deep: #7d5a1c;
+  --gold-light: #edd08f;
+  --navy: #0b1e46;
+  --navy-deep: #071330;
+  --navy-soft: #13285a;
+  --starlight: #eef1f7;
 }
 
-.home { background: var(--navy); color: var(--cream); }
+.home { background: var(--navy); color: var(--starlight); }
 .home :where(h1, h2, h3) { font-family: var(--sc-font-display); font-weight: 400; margin: 0; letter-spacing: 0; }
 .home p { margin: 0; }
 
@@ -38,7 +38,7 @@
 .river__fill { position: absolute; inset: 0; background: var(--gold); transform-origin: top; transform: scaleY(var(--river, 0)); }
 .river a {
   position: relative; display: flex; align-items: center; gap: 0.6rem;
-  color: var(--cream); text-decoration: none; font: 600 0.8rem/1 var(--sc-font-text);
+  color: var(--starlight); text-decoration: none; font: 600 0.8rem/1 var(--sc-font-text);
   min-height: 24px;
 }
 .river a span {
@@ -68,7 +68,7 @@
 .lockup > img { height: 52px; width: auto; }
 .lockup b { display: block; height: 24px; }
 .lockup b img { height: 24px; width: auto; }
-.lockup small { display: block; margin-top: 4px; font: 500 0.6rem/1 var(--sc-font-text); letter-spacing: 0.18em; color: var(--cream); }
+.lockup small { display: block; margin-top: 4px; font: 500 0.6rem/1 var(--sc-font-text); letter-spacing: 0.18em; color: var(--starlight); }
 .hero__top-cta { position: absolute; z-index: 30; top: clamp(1rem, 3vh, 2rem); right: calc(var(--sc-gutter) + 3.5rem); }
 
 .plane { position: absolute; pointer-events: none; }
@@ -89,10 +89,23 @@
   background: linear-gradient(to bottom, transparent, var(--navy-deep)); }
 .hero__scrim { position: absolute; inset: 0 auto 0 0; width: 62%; z-index: 13; pointer-events: none;
   background: linear-gradient(90deg, color-mix(in oklab, var(--navy) 88%, transparent) 0%, color-mix(in oklab, var(--navy) 55%, transparent) 55%, transparent 100%); }
-.hero h1 { font-size: clamp(2.6rem, 5.6vw, 5.5rem); line-height: 1.02; max-width: 12ch; }
+/* The primary tagline is a lockup, not a headline: Montserrat UPPERCASE with
+   CONSISTENT and BRANDS in gold, per the brand guide. Greconian is kept for
+   headings, which is why it is not used here. */
+.hero h1 {
+  font-family: var(--sc-font-text);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.015em;
+  font-size: clamp(1.6rem, 3.35vw, 3.45rem);
+  line-height: 1.06;
+  max-width: none;
+  color: var(--starlight);
+}
+.hero h1 span { display: block; }
 .hero h1 em { font-style: normal; color: var(--gold); }
 .hero .sc-copy--lead { bottom: clamp(3rem, 14vh, 10rem); max-width: min(40rem, 52vw); }
-.hero__sub { margin-top: 1.5rem; max-width: 36ch; font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.25rem); line-height: 1.55; color: var(--cream); }
+.hero__sub { margin-top: 1.5rem; max-width: 36ch; font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.25rem); line-height: 1.55; color: var(--starlight); }
 .hero__actions { margin-top: 2rem; }
 .hero__beat { position: absolute; z-index: 20; left: var(--sc-gutter); top: 30vh; max-width: min(36rem, 46vw); }
 .hero__beat p { font-family: var(--sc-font-display); font-size: clamp(2rem, 4.2vw, 4rem); line-height: 1.04; }
@@ -112,7 +125,7 @@
     background: linear-gradient(180deg, color-mix(in oklab, var(--navy) 94%, transparent) 0%, color-mix(in oklab, var(--navy) 90%, transparent) 62%, transparent 100%); }
   .hero .sc-copy--lead { top: 12svh; bottom: auto; max-width: none; right: var(--sc-gutter); }
   .hero__actions { margin-top: 1.25rem; }
-  .hero h1 { font-size: clamp(2.2rem, 10.4vw, 3rem); }
+  .hero h1 { font-size: clamp(1.7rem, 8.4vw, 2.4rem); }
   .hero__sub { font-size: 1.05rem; }
   .hero__beat { top: 15vh; max-width: none; right: var(--sc-gutter); }
   .hero__beat p { font-size: clamp(2rem, 9vw, 2.6rem); }
@@ -191,7 +204,7 @@
 .piece--wide .piece__media img { width: 100%; height: 100%; object-fit: cover; }
 .piece--empty .piece__media { aspect-ratio: 4 / 5; display: grid; place-items: center; padding: 2rem; text-align: center; }
 .piece--empty .piece__media p { font-family: var(--sc-font-display); color: var(--gold); font-size: 1.4rem; line-height: 1.15; }
-.piece figcaption { margin-top: 0.9rem; font-size: 0.95rem; line-height: 1.4; color: var(--cream); }
+.piece figcaption { margin-top: 0.9rem; font-size: 0.95rem; line-height: 1.4; color: var(--starlight); }
 .piece figcaption b { font-weight: 700; }
 @media (max-width: 860px) {
   .piece__media { height: 46svh; }
@@ -206,8 +219,8 @@
 .month__step { position: absolute; z-index: 20; left: var(--sc-gutter); top: 50%; translate: 0 -50%; max-width: min(32rem, 80vw); }
 .month__step h3 { font-size: clamp(2.2rem, 4.4vw, 4.2rem); line-height: 1; color: var(--gold); }
 .month__step p { margin-top: 1rem; max-width: 30ch; font-size: 1.2rem; line-height: 1.55; }
-.month__when { display: block; margin-bottom: 0.9rem; font: 600 1rem/1 var(--sc-font-text); color: var(--cream); }
-.month { --sc-canvas: #00182a; }
+.month__when { display: block; margin-bottom: 0.9rem; font: 600 1rem/1 var(--sc-font-text); color: var(--starlight); }
+.month { --sc-canvas: #071330; }
 .month .sc-scrim--left { --sc-scrim-a: 94%; z-index: 10; }
 .month .sc-scrim--band { display: none; z-index: 10; }
 @media (max-width: 860px) {

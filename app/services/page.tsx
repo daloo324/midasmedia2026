@@ -61,7 +61,7 @@ export default function ServicesPage() {
   return (
     <>
       <PageHeader
-        edge="bg-cream"
+        edge="bg-mist"
         figure="leaves"
         title={
           <>
@@ -75,7 +75,7 @@ export default function ServicesPage() {
             <li key={s.slug}>
               <a
                 href={`#${s.slug}`}
-                className="block rounded-full bg-navy-soft px-5 py-2.5 text-[15px] font-semibold text-cream transition-colors hover:bg-gold hover:text-navy"
+                className="block rounded-full bg-navy-soft px-5 py-2.5 text-[15px] font-semibold text-starlight transition-colors hover:bg-gold hover:text-navy"
               >
                 {s.title}
               </a>
@@ -85,12 +85,12 @@ export default function ServicesPage() {
       </PageHeader>
 
       {/* ───────── EACH SERVICE ───────── */}
-      <div className="bg-cream text-navy">
+      <div className="bg-mist text-navy">
         {services.map((service, i) => (
           <section
             key={service.slug}
             id={service.slug}
-            className={`scroll-mt-8 py-20 sm:py-28 ${i % 2 === 1 ? "bg-[#efe6d3]" : ""}`}
+            className={`scroll-mt-8 py-20 sm:py-28 ${i % 2 === 1 ? "bg-white" : ""}`}
           >
             <div
               className={`mx-auto grid max-w-7xl items-center gap-12 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20 ${
@@ -127,7 +127,7 @@ export default function ServicesPage() {
                 <h3 className="mt-10 text-lg font-bold">What you get</h3>
                 <ul className="mt-4 grid gap-3 sm:grid-cols-2">
                   {service.includes.map((item) => (
-                    <li key={item} className="rounded-2xl bg-navy px-5 py-4 text-[15px] font-medium leading-snug text-cream">
+                    <li key={item} className="rounded-2xl bg-navy px-5 py-4 text-[15px] font-medium leading-snug text-starlight">
                       {item}
                     </li>
                   ))}
@@ -148,7 +148,7 @@ export default function ServicesPage() {
         <GreekKey className="absolute -left-24 top-0 h-full w-[380px] text-navy-soft opacity-50" />
         <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
           <Reveal>
-            <h2 className="max-w-3xl font-display text-4xl leading-[1.05] text-cream sm:text-5xl">
+            <h2 className="max-w-3xl font-display text-4xl leading-[1.05] text-starlight sm:text-5xl">
               Two ways to <span className="text-gold">work with us.</span>
             </h2>
           </Reveal>
@@ -158,7 +158,7 @@ export default function ServicesPage() {
               <Reveal key={way.name} delay={i * 120}>
                 <article
                   className={`h-full rounded-[2rem] p-8 sm:p-10 ${
-                    i === 0 ? "bg-gold text-navy" : "bg-navy-deep text-cream"
+                    i === 0 ? "bg-gold text-navy" : "bg-navy-deep text-starlight"
                   }`}
                 >
                   <h3 className="font-display text-3xl sm:text-4xl">{way.name}</h3>
@@ -182,7 +182,7 @@ export default function ServicesPage() {
       </section>
 
       {/* ───────── PROCESS ───────── */}
-      <section className="bg-cream py-24 text-navy sm:py-28">
+      <section className="bg-mist py-24 text-navy sm:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <Reveal>
             <h2 className="max-w-3xl font-display text-4xl leading-[1.05] sm:text-5xl">
@@ -194,7 +194,7 @@ export default function ServicesPage() {
             {steps.map((step, i) => (
               <li
                 key={step.title}
-                className={`rounded-[2rem] ${["bg-navy-deep text-cream", "bg-navy-soft text-cream", "bg-gold-deep text-cream", "bg-gold text-navy"][i]}`}
+                className={`rounded-[2rem] ${["bg-navy-deep text-starlight", "bg-navy-soft text-starlight", "bg-white text-navy", "bg-gold text-navy"][i]}`}
               >
                 <Reveal delay={i * 100} className="flex h-full min-h-[16rem] flex-col justify-end p-8">
                   <h3 className="font-display text-2xl xl:text-3xl">{step.title}</h3>
@@ -207,7 +207,7 @@ export default function ServicesPage() {
       </section>
 
       {/* ───────── FAQ ───────── */}
-      <section className="bg-[#efe6d3] py-24 text-navy sm:py-32">
+      <section className="bg-white py-24 text-navy sm:py-32">
         <div className="mx-auto grid max-w-7xl gap-12 px-5 sm:px-8 lg:grid-cols-[0.8fr_1.2fr]">
           <Reveal>
             <h2 className="font-display text-4xl leading-[1.05] sm:text-5xl">Good to know.</h2>
@@ -220,7 +220,7 @@ export default function ServicesPage() {
           </Reveal>
           <div className="grid gap-3">
             {faqs.map((faq) => (
-              <details key={faq.q} className="group rounded-[1.5rem] bg-cream px-6 py-5 sm:px-8">
+              <details key={faq.q} className="group rounded-[1.5rem] bg-mist px-6 py-5 sm:px-8">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-6 text-lg font-bold">
                   {faq.q}
                   <span

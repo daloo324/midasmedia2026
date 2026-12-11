@@ -76,11 +76,11 @@ export function PageHeader({
       />
 
       <div className="relative mx-auto max-w-7xl px-5 sm:px-8">
-        <h1 className="rise max-w-[15ch] font-display text-[clamp(2.4rem,5.4vw,5rem)] leading-[1.02] text-cream">
+        <h1 className="rise max-w-[15ch] font-display text-[clamp(2.4rem,5.4vw,5rem)] leading-[1.02] text-starlight">
           {title}
         </h1>
         <p
-          className="rise mt-8 max-w-xl text-lg leading-relaxed text-cream"
+          className="rise mt-8 max-w-xl text-lg leading-relaxed text-starlight"
           style={{ animationDelay: "160ms" }}
         >
           {intro}
