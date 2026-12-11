@@ -17,6 +17,20 @@
   - **Montserrat** for body text, buttons, numbers and contact details (the same font as "MEDIA SOLUTIONS" in the logo). The font file is stored in the project (`app/fonts/Montserrat-Variable.woff2`), so the site doesn't depend on Google Fonts.
 - **Signature details:** the Greek key (maze-like) border pattern from the crest, the navy/gold diagonal split from the cover banner, and the crowned king logo.
 
+### How the two fonts are used (don't mix these up)
+
+**Greconian is the display voice. It does one job: the big line.**
+- **Use it for:** page headings and section headings, the full-sentence statement lines ("Most brands don't look weak because of one bad post…"), work and process card titles, and the gold close headline.
+- **Keep it short.** A heading is one to eight words. On posters, one to four.
+- **Weight 400 only.** There is no bold, and a fake bold ruins the letterforms.
+- **Leading 1.02–1.06.** It is cut to sit tight; default line height makes it look loose.
+- **One or two Greconian moments per screen.** If everything is set in it, nothing stands out and the page gets heavy.
+- **Never below about 28px.** Its E reads as a sigma and its A as a lambda, so small sizes stop being legible.
+
+**Never set Greconian in:** body copy, paragraphs, lists, buttons, eyebrows or small labels (those are Montserrat 600, UPPERCASE, 0.3em tracking), the tagline lockup, phone numbers, email addresses, prices or any figure. Numbers and contact details are always Montserrat, because Greconian's numerals and its A/E shapes are hard to read at a glance.
+
+**The tagline is a lockup, not a heading.** "Consistent content. Stronger brands." is set in Montserrat Bold, UPPERCASE, with **CONSISTENT** and **BRANDS** in gold and the rest in starlight (navy on gold grounds). That is why the hero tagline and the footer tagline are not in Greconian — this is deliberate and matches the brand guide, not an oversight.
+
 ## Pages
 - **Homepage** (`/`): a scroll-driven page built with the scroll-craft method. It is a run of seven scenes in which the page turns from marble to gold as you scroll: (1) a layered hero in a dark marble hall (the crowned marble king, a giant MIDAS behind him, gold monstera leaves in front, moving at different speeds), with "Consistent content. Stronger brands."; (2) "Most brands don't look weak because of one bad post..." on plain navy; (3) **the Midas touch**: visitors run their cursor (or tap) over the marble king and he turns to gold where they touch; scrolling gilds him too, and at 40% the gold floods the whole screen ("Everything we touch turns to gold."); (4) "What we make" on gold; (5) "Our work", which slides sideways and includes two "Client work arriving soon" slots; (6) "Gold, every week", where a river of liquid gold flows as you scroll and the four steps appear along it; (7) a gold close where the crest is a seal you press to start on WhatsApp, with the page links underneath. On the right edge, "the river" fills with gold as you go down and jumps to each scene. The homepage has its own menu and footer, so the site-wide ones are hidden there.
 - **About** (`/about`): why the studio is called Midas, the "Consistent content. Stronger brands." philosophy, four rules we design by, and the three kinds of business we work with.
@@ -67,6 +81,7 @@ The original full-size files have been removed from the website (they were publi
 - The site is built as a "static export" (set in `next.config.ts`), so it runs on ordinary web hosting without a server. Because of that, pictures aren't resized by Next.js on the fly, and every page address ends in a slash (e.g. `/about/`).
 
 ## Recent Changes
+- 2026-12-11: The hero tagline is now set the way the brand guide asks (Montserrat UPPERCASE, with CONSISTENT and BRANDS in gold) instead of Greconian, and the footer tagline matches it. The fourth "how it works" card is white instead of a large dark gold fill, so the run now steps navy → navy → white → gold. Added a note in this file on where Greconian belongs and where it must not be used.
 - 2026-12-11: Moved the whole site onto the current **Moonlight** palette from the brand kit: Midnight Navy `#0B1E46`, Midas Gold `#E4BC6A`, Silver Mist `#E9EDF3` and Starlight `#EEF1F7`. The warm navy/gold/cream set the site launched with was retired by the brand kit on 5 Dec. Also: the footer logo is now the white wordmark (the gold wordmark is not allowed by the guide), the tagline is written "Consistent content. Stronger brands." everywhere, the Work page swatches show the current colours, and the one-off cream tint `#efe6d3` is now white. The Brand Health Check keeps its own separate palette on purpose.
 - 2026-12-07: Set up automatic publishing. Changes to `main` on GitHub now build the site and upload it to Hostinger over FTP. Switched the site to a static export so it runs on plain hosting.
 - 2026-12-04: Added a legal line to both footers (the homepage's own footer and the footer on every other page): "Midas Media Solutions is a trading name of Flynn Kagiso Holdings (Pty) Ltd." Meta checks that the website shows how the trading name links to the registered company when it verifies the business.

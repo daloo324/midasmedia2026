@@ -67,7 +67,8 @@ export default function Home() {
 
             <div className="sc-copy sc-copy--lead" data-sc-cue="0 0.6 0">
               <h1>
-                Consistent content. <em>Stronger brands.</em>
+                <span><em>Consistent</em> content.</span>
+                <span>Stronger <em>brands.</em></span>
               </h1>
               <p className="hero__sub">
                 Midas Media is a design studio in Gaborone. We make the social content, brand

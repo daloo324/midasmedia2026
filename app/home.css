@@ -89,7 +89,20 @@
   background: linear-gradient(to bottom, transparent, var(--navy-deep)); }
 .hero__scrim { position: absolute; inset: 0 auto 0 0; width: 62%; z-index: 13; pointer-events: none;
   background: linear-gradient(90deg, color-mix(in oklab, var(--navy) 88%, transparent) 0%, color-mix(in oklab, var(--navy) 55%, transparent) 55%, transparent 100%); }
-.hero h1 { font-size: clamp(2.6rem, 5.6vw, 5.5rem); line-height: 1.02; max-width: 12ch; }
+/* The primary tagline is a lockup, not a headline: Montserrat UPPERCASE with
+   CONSISTENT and BRANDS in gold, per the brand guide. Greconian is kept for
+   headings, which is why it is not used here. */
+.hero h1 {
+  font-family: var(--sc-font-text);
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.015em;
+  font-size: clamp(1.6rem, 3.35vw, 3.45rem);
+  line-height: 1.06;
+  max-width: none;
+  color: var(--starlight);
+}
+.hero h1 span { display: block; }
 .hero h1 em { font-style: normal; color: var(--gold); }
 .hero .sc-copy--lead { bottom: clamp(3rem, 14vh, 10rem); max-width: min(40rem, 52vw); }
 .hero__sub { margin-top: 1.5rem; max-width: 36ch; font-size: clamp(1.05rem, 0.95rem + 0.4vw, 1.25rem); line-height: 1.55; color: var(--starlight); }
@@ -112,7 +125,7 @@
     background: linear-gradient(180deg, color-mix(in oklab, var(--navy) 94%, transparent) 0%, color-mix(in oklab, var(--navy) 90%, transparent) 62%, transparent 100%); }
   .hero .sc-copy--lead { top: 12svh; bottom: auto; max-width: none; right: var(--sc-gutter); }
   .hero__actions { margin-top: 1.25rem; }
-  .hero h1 { font-size: clamp(2.2rem, 10.4vw, 3rem); }
+  .hero h1 { font-size: clamp(1.7rem, 8.4vw, 2.4rem); }
   .hero__sub { font-size: 1.05rem; }
   .hero__beat { top: 15vh; max-width: none; right: var(--sc-gutter); }
   .hero__beat p { font-size: clamp(2rem, 9vw, 2.6rem); }

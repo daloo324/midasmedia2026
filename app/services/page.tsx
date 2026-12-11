@@ -194,7 +194,7 @@ export default function ServicesPage() {
             {steps.map((step, i) => (
               <li
                 key={step.title}
-                className={`rounded-[2rem] ${["bg-navy-deep text-starlight", "bg-navy-soft text-starlight", "bg-gold-deep text-starlight", "bg-gold text-navy"][i]}`}
+                className={`rounded-[2rem] ${["bg-navy-deep text-starlight", "bg-navy-soft text-starlight", "bg-white text-navy", "bg-gold text-navy"][i]}`}
               >
                 <Reveal delay={i * 100} className="flex h-full min-h-[16rem] flex-col justify-end p-8">
                   <h3 className="font-display text-2xl xl:text-3xl">{step.title}</h3>

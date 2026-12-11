@@ -50,7 +50,10 @@ export function Footer() {
               </li>
             ))}
           </ul>
-          <p>Consistent content. Stronger brands.</p>
+          <p className="font-semibold uppercase tracking-[0.08em]">
+            <span className="text-gold">Consistent</span> content. Stronger{" "}
+            <span className="text-gold">brands.</span>
+          </p>
           <p>Gaborone, {new Date().getFullYear()}</p>
         </div>
 
