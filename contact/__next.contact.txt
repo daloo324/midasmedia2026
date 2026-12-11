@@ -1,0 +1,4 @@
+1:"$Sreact.fragment"
+2:I[22556,["/midasmedia2026/_next/static/chunks/54ae515af35136ef.js","/midasmedia2026/_next/static/chunks/5622645213660dbb.js"],"default"]
+3:I[98343,["/midasmedia2026/_next/static/chunks/54ae515af35136ef.js","/midasmedia2026/_next/static/chunks/5622645213660dbb.js"],"default"]
+0:{"buildId":"r7GNFoTagkLh9FjCD3Yek","rsc":["$","$1","c",{"children":[null,["$","$L2",null,{"parallelRouterKey":"children","template":["$","$L3",null,{}]}]]}],"loading":null,"isPartial":false}

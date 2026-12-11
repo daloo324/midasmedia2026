@@ -1,0 +1,11 @@
+:HL["/midasmedia2026/_next/static/chunks/63ec6bf489ba63a4.css","style"]
+:HL["/midasmedia2026/_next/static/media/Greconian-s.p.25c24974.ttf","font",{"crossOrigin":"","type":"font/ttf"}]
+:HL["/midasmedia2026/_next/static/media/Montserrat_Variable-s.p.e0913c4e.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/midasmedia2026/_next/static/chunks/9856e200d464bbdf.css","style"]
+:HL["/home/bust-marble.webp","image",{"fetchPriority":"high"}]
+:HL["/home/leaves.webp","image"]
+:HL["/images/king-mark.png","image"]
+:HL["/images/wordmark-white.png","image"]
+:HL["/home/river-poster.webp","image"]
+:HL["/images/crest-badge.webp","image"]
+0:{"buildId":"r7GNFoTagkLh9FjCD3Yek","tree":{"name":"","paramType":null,"paramKey":"","hasRuntimePrefetch":false,"slots":{"children":{"name":"__PAGE__","paramType":null,"paramKey":"__PAGE__","hasRuntimePrefetch":false,"slots":null,"isRootLayout":false}},"isRootLayout":true},"staleTime":300}
