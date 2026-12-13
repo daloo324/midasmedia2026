@@ -32,7 +32,7 @@ export function Navbar() {
               className="h-6 w-auto"
               priority
             />
-            <span className="mt-1 text-[0.6rem] font-medium tracking-[0.18em] text-cream">
+            <span className="mt-1 text-[0.6rem] font-medium tracking-[0.18em] text-starlight">
               MEDIA SOLUTIONS
             </span>
           </span>
@@ -47,7 +47,7 @@ export function Navbar() {
                   href={link.href}
                   aria-current={active ? "page" : undefined}
                   className={`border-b-2 pb-1 transition-colors hover:text-gold ${
-                    active ? "border-gold text-gold" : "border-transparent text-cream"
+                    active ? "border-gold text-gold" : "border-transparent text-starlight"
                   }`}
                 >
                   {link.label}
@@ -93,7 +93,7 @@ export function Navbar() {
                 href={link.href}
                 onClick={() => setOpen(false)}
                 className={`block py-3 font-display text-3xl ${
-                  pathname === link.href ? "text-gold" : "text-cream"
+                  pathname === link.href ? "text-gold" : "text-starlight"
                 }`}
               >
                 {link.label}

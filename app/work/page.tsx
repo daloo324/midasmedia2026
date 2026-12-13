@@ -8,7 +8,7 @@ import { Reveal } from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "How we built the Midas Media Solutions brand: crest, wordmark, campaign poster, banners and device rollout.",
+    "How we built the Midas Media Solutions brand, and the Heritage Horizons launch campaign: crest, wordmark, posters, banners, device rollout and a 14-day social launch.",
 };
 
 const deliverables = [
@@ -22,10 +22,26 @@ const deliverables = [
   "Social media templates",
 ];
 
+// Heritage Horizons: the 14-day launch run, in the order it went out.
+const hhPosts = [
+  { src: "/images/work/hh/hh-01.webp", alt: "180+ places that tell our story" },
+  { src: "/images/work/hh/hh-02.webp", alt: "1,000+ km from Gaborone. Distance shouldn't decide who gets to see it." },
+  { src: "/images/work/hh/hh-05.webp", alt: "Botswana's heritage in your hands: a learner in a VR headset" },
+  { src: "/images/work/hh/hh-07.webp", alt: "Our first tour: the Three Dikgosi, up close" },
+  { src: "/images/work/hh/hh-09.webp", alt: "Six virtues. One tour." },
+  { src: "/images/work/hh/hh-10.webp", alt: "Every tour starts here: a camera rig behind the scenes" },
+  { src: "/images/work/hh/hh-12.webp", alt: "A field trip without the bus" },
+  { src: "/images/work/hh/hh-14.webp", alt: "Explore. Learn. Belong. Anywhere." },
+];
+const hhCarousel = ["s1", "s2", "s3", "s4", "s5"].map((k, i) => ({
+  src: `/images/work/hh/hh-${k}.webp`,
+  alt: `What is Heritage Horizons? Carousel slide ${i + 1} of 5`,
+}));
+
 const palette = [
-  { name: "Royal Navy", hex: "#002333", className: "bg-navy-deep text-cream" },
-  { name: "Midas Gold", hex: "#C79C51", className: "bg-gold text-navy" },
-  { name: "Marble Cream", hex: "#F7F2E8", className: "bg-cream text-navy" },
+  { name: "Midnight Navy", hex: "#0B1E46", className: "bg-navy text-starlight" },
+  { name: "Midas Gold", hex: "#E4BC6A", className: "bg-gold text-navy" },
+  { name: "Silver Mist", hex: "#E9EDF3", className: "bg-mist text-navy" },
 ];
 
 export default function WorkPage() {
@@ -42,11 +58,11 @@ export default function WorkPage() {
       >
         <dl className="rise mt-10 grid max-w-3xl gap-x-10 gap-y-3 text-[15px] sm:grid-cols-[auto_1fr]" style={{ animationDelay: "300ms" }}>
           <dt className="font-bold text-gold">Client</dt>
-          <dd className="text-cream">Midas Media Solutions</dd>
+          <dd className="text-starlight">Midas Media Solutions</dd>
           <dt className="font-bold text-gold">Services</dt>
-          <dd className="text-cream">Identity, content, web</dd>
+          <dd className="text-starlight">Identity, content, web</dd>
           <dt className="font-bold text-gold">Line</dt>
-          <dd className="text-cream">Consistent content, stronger brands</dd>
+          <dd className="text-starlight">Consistent content. Stronger brands.</dd>
         </dl>
       </PageHeader>
 
@@ -96,7 +112,7 @@ export default function WorkPage() {
       <section className="relative overflow-hidden bg-navy py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <Reveal>
-            <h2 className="max-w-3xl font-display text-4xl leading-[1.05] text-cream sm:text-5xl">
+            <h2 className="max-w-3xl font-display text-4xl leading-[1.05] text-starlight sm:text-5xl">
               The crest, the wordmark, <span className="text-gold">the colours.</span>
             </h2>
           </Reveal>
@@ -116,7 +132,7 @@ export default function WorkPage() {
             </Reveal>
             <div className="grid gap-5 lg:col-span-7">
               <Reveal delay={100}>
-                <div className="flex flex-col items-center justify-center gap-6 rounded-[2rem] bg-cream p-10 sm:flex-row sm:p-14">
+                <div className="flex flex-col items-center justify-center gap-6 rounded-[2rem] bg-mist p-10 sm:flex-row sm:p-14">
                   <Image src="/images/king-mark.png" alt="" width={510} height={852} className="h-28 w-auto" />
                   <div>
                     <Image
@@ -146,7 +162,7 @@ export default function WorkPage() {
       </section>
 
       {/* ───────── CAMPAIGN ───────── */}
-      <section className="bg-cream py-24 text-navy sm:py-32">
+      <section className="bg-mist py-24 text-navy sm:py-32">
         <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
           <Reveal>
             <figure className="overflow-hidden rounded-[2rem]">
@@ -204,7 +220,7 @@ export default function WorkPage() {
                   className="w-full"
                 />
               </figure>
-              <div className="flex-1 rounded-[2rem] bg-navy p-8 text-cream sm:p-10">
+              <div className="flex-1 rounded-[2rem] bg-navy p-8 text-starlight sm:p-10">
                 <h3 className="font-display text-2xl text-gold">What we delivered</h3>
                 <ul className="mt-6 grid gap-x-6 gap-y-3 text-[15px] sm:grid-cols-2">
                   {deliverables.map((d) => (
@@ -213,6 +229,72 @@ export default function WorkPage() {
                 </ul>
               </div>
             </Reveal>
+          </div>
+        </div>
+      </section>
+
+      {/* ───────── CLIENT: HERITAGE HORIZONS ───────── */}
+      <section id="heritage-horizons" className="scroll-mt-24 bg-navy py-24 text-starlight sm:py-32">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+          <Reveal className="grid gap-10 lg:grid-cols-2 lg:items-end">
+            <h2 className="font-display text-4xl leading-[1.05] sm:text-5xl">
+              Heritage Horizons: <span className="text-gold">a launch, day by day.</span>
+            </h2>
+            <div>
+              <p className="max-w-xl text-lg leading-relaxed">
+                Heritage Horizons takes Botswana&apos;s heritage sites online as 360° and VR
+                tours. We built its launch run: fourteen days of posts, two how-it-works
+                carousels and matching stories, all in one system, so the feed reads as a
+                single story.
+              </p>
+              <dl className="mt-8 grid gap-x-10 gap-y-3 text-[15px] sm:grid-cols-[auto_1fr]">
+                <dt className="font-bold text-gold">Client</dt>
+                <dd>Heritage Horizons</dd>
+                <dt className="font-bold text-gold">Services</dt>
+                <dd>Social content, launch campaign</dd>
+                <dt className="font-bold text-gold">Line</dt>
+                <dd>Every site, within reach.</dd>
+              </dl>
+            </div>
+          </Reveal>
+
+          <Reveal>
+            <figure className="mt-14 overflow-hidden rounded-[2rem]">
+              <Image
+                src="/images/work/hh/hh-board.webp"
+                alt="Six Heritage Horizons launch posts shown together"
+                width={2100}
+                height={1400}
+                className="w-full"
+              />
+            </figure>
+          </Reveal>
+
+          <div className="mt-5 grid grid-cols-2 gap-5 lg:grid-cols-4">
+            {hhPosts.map((p, i) => (
+              <Reveal key={p.src} delay={(i % 4) * 80}>
+                <figure className="overflow-hidden rounded-[1.5rem]">
+                  <Image src={p.src} alt={p.alt} width={1080} height={1080} className="w-full" />
+                </figure>
+              </Reveal>
+            ))}
+          </div>
+
+          <Reveal className="mt-20">
+            <h3 className="font-display text-2xl text-gold sm:text-3xl">The carousel: what is it?</h3>
+            <p className="mt-3 max-w-xl text-[15px] leading-relaxed">
+              Five slides that explain the platform in three ideas: a virtual tour, a national
+              record and a classroom tool.
+            </p>
+          </Reveal>
+          <div className="mt-8 grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-5">
+            {hhCarousel.map((p, i) => (
+              <Reveal key={p.src} delay={i * 60}>
+                <figure className="overflow-hidden rounded-[1.25rem]">
+                  <Image src={p.src} alt={p.alt} width={1080} height={1080} className="w-full" />
+                </figure>
+              </Reveal>
+            ))}
           </div>
         </div>
       </section>

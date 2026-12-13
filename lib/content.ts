@@ -99,7 +99,7 @@ export type WorkTile = {
   year?: string;
   image?: string;
   alt?: string;
-  ground?: "navy" | "gold" | "cream";
+  ground?: "navy" | "gold" | "mist";
   fit?: "cover" | "contain";
   href?: string;
 };
@@ -107,8 +107,8 @@ export type WorkTile = {
 export const workTiles: WorkTile[] = [
   { title: "Midas multi-device rollout", category: "Web", year: "2026", image: "/images/devices-cover.webp", alt: "Midas brand shown across laptop, tablet and phone screens", fit: "cover", href: "/work" },
   { title: "Midas campaign poster", category: "Social", year: "2026", image: "/images/statue-poster.webp", alt: "Campaign poster: marble statue of a king in a gold crown and reflective sunglasses", fit: "cover", href: "/work" },
-  { title: "Client project", category: "Coming soon" },
-  { title: "Client project", category: "Coming soon" },
+  { title: "Heritage Horizons launch", category: "Social", year: "2026", image: "/images/work/hh/hh-board.webp", alt: "Six Heritage Horizons launch posts: Access. Educate. Inspire., the Three Dikgosi tour, a how-to carousel and a classroom VR post", fit: "cover", href: "/work#heritage-horizons" },
+  { title: "Heritage Horizons", category: "Social", year: "2026", image: "/images/work/hh/hh-05.webp", alt: "Heritage Horizons post: Botswana's heritage in your hands, a learner in a VR headset at the Three Dikgosi monument", fit: "cover", href: "/work#heritage-horizons" },
   { title: "Midas cover banner", category: "Print", year: "2026", image: "/images/cover.webp", alt: "Midas cover banner reading Your Brand Partner, split diagonally in navy and gold", fit: "cover", href: "/work" },
   { title: "Midas crest", category: "Identity", year: "2026", image: "/images/crest-badge.webp", alt: "The Midas crest: a bearded king with a crown inside a Greek key circle", ground: "gold", fit: "contain", href: "/work" },
 ];

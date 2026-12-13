@@ -43,7 +43,7 @@ export default function ContactPage() {
             <h2 className="font-display text-2xl">What happens next</h2>
             <ol className="mt-6 grid gap-3">
               {next.map((step) => (
-                <li key={step.title} className="rounded-[1.5rem] bg-navy p-6 text-cream">
+                <li key={step.title} className="rounded-[1.5rem] bg-navy p-6 text-starlight">
                   <h3 className="font-display text-xl text-gold">{step.title}</h3>
                   <p className="mt-2 text-[17px] leading-relaxed">{step.body}</p>
                 </li>
@@ -63,7 +63,7 @@ export default function ContactPage() {
       <section className="bg-navy py-20 sm:py-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <Reveal className="mb-12">
-            <h2 className="font-display text-3xl leading-[1.08] text-cream sm:text-4xl">
+            <h2 className="font-display text-3xl leading-[1.08] text-starlight sm:text-4xl">
               Or reach us directly. <span className="text-gold">Pick whatever&apos;s easiest.</span>
             </h2>
           </Reveal>

@@ -49,7 +49,7 @@ export default function AboutPage() {
   return (
     <>
       <PageHeader
-        edge="bg-cream"
+        edge="bg-mist"
         figure="king"
         title={
           <>
@@ -60,7 +60,7 @@ export default function AboutPage() {
       />
 
       {/* ───────── THE NAME ───────── */}
-      <section className="bg-cream py-24 text-navy sm:py-32">
+      <section className="bg-mist py-24 text-navy sm:py-32">
         <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
           <Reveal>
             <figure className="overflow-hidden rounded-[2rem]">
@@ -121,7 +121,7 @@ export default function AboutPage() {
       <section className="relative overflow-hidden bg-navy py-24 sm:py-32">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <Reveal>
-            <h2 className="max-w-3xl font-display text-4xl leading-[1.05] text-cream sm:text-5xl">
+            <h2 className="max-w-3xl font-display text-4xl leading-[1.05] text-starlight sm:text-5xl">
               Four rules we <span className="text-gold">design by.</span>
             </h2>
           </Reveal>
@@ -130,7 +130,7 @@ export default function AboutPage() {
               <Reveal key={b.title} delay={i * 100}>
                 <article className={`h-full rounded-[2rem] p-8 transition-transform duration-300 hover:-translate-y-1 sm:p-10 ${i % 3 === 0 ? "bg-navy-deep" : "bg-navy-soft"}`}>
                   <h3 className="font-display text-2xl text-gold sm:text-3xl">{b.title}</h3>
-                  <p className="mt-4 text-lg leading-relaxed text-cream">{b.body}</p>
+                  <p className="mt-4 text-lg leading-relaxed text-starlight">{b.body}</p>
                 </article>
               </Reveal>
             ))}
@@ -139,7 +139,7 @@ export default function AboutPage() {
       </section>
 
       {/* ───────── WHO WE WORK WITH ───────── */}
-      <section className="bg-cream py-24 text-navy sm:py-32">
+      <section className="bg-mist py-24 text-navy sm:py-32">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <Reveal className="grid gap-6 lg:grid-cols-2 lg:items-end">
             <div>
@@ -154,7 +154,7 @@ export default function AboutPage() {
           </Reveal>
           <div className="mt-14 grid gap-4 md:grid-cols-3">
             {clients.map((c, i) => (
-              <Reveal key={c.title} delay={i * 100} className={`h-full rounded-[2rem] p-8 sm:p-10 ${["bg-[#efe6d3]", "bg-gold", "bg-navy text-cream"][i]}`}>
+              <Reveal key={c.title} delay={i * 100} className={`h-full rounded-[2rem] p-8 sm:p-10 ${["bg-white", "bg-gold", "bg-navy text-starlight"][i]}`}>
                 <h3 className="font-display text-2xl sm:text-3xl">{c.title}</h3>
                 <p className="mt-4 text-lg leading-relaxed">{c.body}</p>
               </Reveal>

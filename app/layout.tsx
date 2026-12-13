@@ -26,7 +26,7 @@ const montserrat = localFont({
 export const metadata: Metadata = {
   metadataBase: new URL("https://midasmedia.co.bw"),
   title: {
-    default: "Midas Media Solutions | Consistent Content, Stronger Brands",
+    default: "Midas Media Solutions | Consistent content. Stronger brands.",
     template: "%s | Midas Media Solutions",
   },
   description:
