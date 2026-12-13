@@ -44,7 +44,7 @@ export function PageHeader({
       />
       <div
         aria-hidden="true"
-        className="absolute inset-0 -z-20 bg-[linear-gradient(90deg,rgba(0,35,51,0.95)_0%,rgba(0,35,51,0.82)_45%,rgba(0,35,51,0.2)_100%)] max-lg:bg-[linear-gradient(180deg,rgba(0,35,51,0.95)_0%,rgba(0,35,51,0.88)_60%,rgba(0,35,51,0.55)_100%)]"
+        className="absolute inset-0 -z-20 bg-[linear-gradient(90deg,rgba(11,30,70,0.95)_0%,rgba(11,30,70,0.82)_45%,rgba(11,30,70,0.2)_100%)] max-lg:bg-[linear-gradient(180deg,rgba(11,30,70,0.95)_0%,rgba(11,30,70,0.88)_60%,rgba(11,30,70,0.55)_100%)]"
       />
 
       {/* The figure, standing on the floor of the section */}
