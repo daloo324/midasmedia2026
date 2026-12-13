@@ -234,7 +234,12 @@ export function TouchStage({ sectionId }: { sectionId: string }) {
 
   return (
     <div className="sc-stage" data-sc-stage>
-      <div className="touch__flood" aria-hidden="true" />
+      {/* The gold close: Greek ruins on a vast plain, washed in Midas Gold (multiplied onto the
+          gold, so the open sky stays gold behind the copy and the ruins read as deeper gold). */}
+      <div className="touch__flood" aria-hidden="true">
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img className="touch__land" src="/home/ruins.webp" alt="" width={1787} height={1444} loading="lazy" decoding="async" />
+      </div>
       <div className="touch__grid">
         <div className="touch__copy" aria-live="polite">
           <div className="touch__before" aria-hidden={gold}>

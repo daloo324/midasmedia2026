@@ -120,6 +120,7 @@ export default function Home() {
                   <Link href={c.href}>
                     <h3>{c.name}</h3>
                     <p>{c.body}</p>
+                    <span className="make__arr" aria-hidden="true">→</span>
                   </Link>
                 </li>
               ))}
@@ -133,7 +134,7 @@ export default function Home() {
             <div className="work__rail" data-sc-pan="0.08">
               <div className="work__lead">
                 <h2>Our work</h2>
-                <p>Our own brand first. Client projects are being added as they launch.</p>
+                <p>Our own brand, and the first client launches.</p>
                 <Link href="/work">The Midas case study →</Link>
               </div>
               {workTiles.map((t, i) => {
