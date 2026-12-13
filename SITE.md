@@ -60,7 +60,7 @@ The original full-size files have been removed from the website (they were publi
 
 ## Publishing (how changes go live)
 - Every change saved to the `main` branch on GitHub publishes itself: GitHub builds the site into plain files and uploads them to the Hostinger hosting (the `public_html` folder for midasmedia.co.bw) over FTP. It takes about 2 minutes. You can watch it, or run it again by hand, under the **Actions** tab on GitHub.
-- The steps are in `.github/workflows/deploy.yml`. The FTP login is kept as three GitHub secrets (Settings > Secrets and variables > Actions): `FTP_SERVER`, `FTP_USERNAME` and `FTP_PASSWORD`. If they're missing, the job stops with a warning and uploads nothing.
+- The steps are in `.github/workflows/deploy.yml`. The FTP login is kept as three GitHub secrets (Settings > Secrets and variables > Actions): `FTP_SERVER`, `FTP_USERNAME` and `FTP_PASSWORD`. If they're missing, the job stops with a warning and uploads nothing. `FTP_SERVER` is Hostinger's server address `82.25.102.152` (the name ftp.midasmedia.co.bw doesn't work), and the upload uses the `u483236142.Github` FTP account.
 - The site is built as a "static export" (set in `next.config.ts`), so it runs on ordinary web hosting without a server. Because of that, pictures aren't resized by Next.js on the fly, and every page address ends in a slash (e.g. `/about/`).
 
 ## Recent Changes
