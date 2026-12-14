@@ -105,12 +105,12 @@ export type WorkTile = {
 };
 
 export const workTiles: WorkTile[] = [
-  { title: "Midas multi-device rollout", category: "Web", year: "2026", image: "/images/devices-cover.webp", alt: "Midas brand shown across laptop, tablet and phone screens", fit: "cover", href: "/work" },
-  { title: "Midas campaign poster", category: "Social", year: "2026", image: "/images/statue-poster.webp", alt: "Campaign poster: marble statue of a king in a gold crown and reflective sunglasses", fit: "cover", href: "/work" },
+  { title: "Munchie Munchie on the road", category: "Identity", year: "2026", image: "/images/work/munchie/mm-taxi.webp", alt: "An orange taxi with a Munchie Munchie delivery bag in the open boot", fit: "cover", href: "/work#munchie-munchie" },
+  { title: "Munchie Munchie launch video", category: "Motion", year: "2026", image: "/images/work/munchie/mm-launch-poster.webp", alt: "Munchie Munchie launch video: a chat with favourite restaurants inside it", fit: "cover", href: "/work#munchie-munchie" },
   { title: "Heritage Horizons launch", category: "Social", year: "2026", image: "/images/work/hh/hh-board.webp", alt: "Six Heritage Horizons launch posts: Access. Educate. Inspire., the Three Dikgosi tour, a how-to carousel and a classroom VR post", fit: "cover", href: "/work#heritage-horizons" },
   { title: "Heritage Horizons", category: "Social", year: "2026", image: "/images/work/hh/hh-05.webp", alt: "Heritage Horizons post: Botswana's heritage in your hands, a learner in a VR headset at the Three Dikgosi monument", fit: "cover", href: "/work#heritage-horizons" },
-  { title: "Midas cover banner", category: "Print", year: "2026", image: "/images/cover.webp", alt: "Midas cover banner reading Your Brand Partner, split diagonally in navy and gold", fit: "cover", href: "/work" },
-  { title: "Midas crest", category: "Identity", year: "2026", image: "/images/crest-badge.webp", alt: "The Midas crest: a bearded king with a crown inside a Greek key circle", ground: "gold", fit: "contain", href: "/work" },
+  { title: "Munchie Munchie packaging", category: "Identity", year: "2026", image: "/images/work/munchie/mm-box.webp", alt: "Munchie Munchie logo on a white food box", fit: "cover", href: "/work#munchie-munchie" },
+  { title: "Munchie Munchie driver post", category: "Social", year: "2026", image: "/images/work/munchie/mm-post-taxi.webp", alt: "Munchie Munchie post: Got a taxi? Deliver with us.", fit: "cover", href: "/work#munchie-munchie" },
 ];
 
 // image: shown in the open panel of "How it works" on the homepage

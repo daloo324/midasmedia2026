@@ -134,11 +134,11 @@ export default function Home() {
             <div className="work__rail" data-sc-pan="0.08">
               <div className="work__lead">
                 <h2>Our work</h2>
-                <p>Our own brand, and the first client launches.</p>
-                <Link href="/work">The Midas case study →</Link>
+                <p>Brands and launches for Botswana businesses.</p>
+                <Link href="/work">See the case studies →</Link>
               </div>
               {workTiles.map((t, i) => {
-                const wide = t.image === "/images/cover.webp";
+                const wide = false;
                 if (!t.image) {
                   return (
                     <figure className="piece piece--empty" key={`empty-${i}`}>

@@ -1,25 +1,48 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import { ContactCTA } from "@/components/ContactCTA";
-import { GreekKey } from "@/components/GreekKey";
 import { PageHeader } from "@/components/PageHeader";
 import { Reveal } from "@/components/Reveal";
 
 export const metadata: Metadata = {
   title: "Work",
   description:
-    "How we built the Midas Media Solutions brand, and the Heritage Horizons launch campaign: crest, wordmark, posters, banners, device rollout and a 14-day social launch.",
+    "Client work by Midas Media: the Munchie Munchie brand identity and launch, and the Heritage Horizons 14-day social launch campaign.",
 };
 
-const deliverables = [
-  "Crest and king mark",
-  "Custom Greek-style wordmark",
-  "Navy and gold colour palette",
-  "Greek key pattern system",
-  "Campaign poster",
-  "Cover banners",
-  "Laptop, tablet and phone mockups",
-  "Social media templates",
+// Munchie Munchie: files live in public/images/work/munchie/
+const MM = "/images/work/munchie";
+
+const mmPalette = [
+  { name: "Orange", hex: "#CC4E14", bg: "#CC4E14", fg: "#FFFFFF" },
+  { name: "Cocoa", hex: "#5E331E", bg: "#5E331E", fg: "#F8E9D2" },
+  { name: "Cream", hex: "#F8E9D2", bg: "#F8E9D2", fg: "#5E331E" },
+  { name: "Saffron", hex: "#F0B20B", bg: "#F0B20B", fg: "#16100E" },
+];
+
+const mmInUse = [
+  { src: `${MM}/mm-bag.webp`, alt: "Munchie Munchie logo on a white takeaway bag on a restaurant counter" },
+  { src: `${MM}/mm-box.webp`, alt: "Munchie Munchie logo on a white food box next to an iced drink" },
+  { src: `${MM}/mm-phone.webp`, alt: "A phone showing the Munchie Munchie app icon and an Order on WhatsApp button" },
+];
+
+// Launch run, in the order it went out.
+const mmPosts = [
+  { src: `${MM}/mm-post-queue.webp`, w: 1080, h: 1350, alt: "Teaser post: Sale ke eme!! Drive there, queue, wait, drive back. Something's coming to Mochudi and Pilane." },
+  { src: `${MM}/mm-post-taxi.webp`, w: 1080, h: 1350, alt: "Driver post: Got a taxi? Deliver with us." },
+  { src: `${MM}/mm-post-rank.webp`, w: 1080, h: 1080, alt: "Driver sign-up post: Waiting at the rank? Get paid to deliver." },
+  { src: `${MM}/mm-post-hungry.webp`, w: 1080, h: 1620, alt: "Customer post: Hungry? Just WhatsApp us. No app needed, local taxi to your door, pay with Orange Money." },
+];
+
+const mmDeliverables = [
+  "Logo and app icon",
+  "Colour palette and type",
+  "Brand guide",
+  "Logo animation",
+  "Launch video",
+  "Launch social posts",
+  "Customer and restaurant flyers",
+  "Business cards",
 ];
 
 // Heritage Horizons: the 14-day launch run, in the order it went out.
@@ -38,12 +61,6 @@ const hhCarousel = ["s1", "s2", "s3", "s4", "s5"].map((k, i) => ({
   alt: `What is Heritage Horizons? Carousel slide ${i + 1} of 5`,
 }));
 
-const palette = [
-  { name: "Midnight Navy", hex: "#0B1E46", className: "bg-navy text-starlight" },
-  { name: "Midas Gold", hex: "#E4BC6A", className: "bg-gold text-navy" },
-  { name: "Silver Mist", hex: "#E9EDF3", className: "bg-mist text-navy" },
-];
-
 export default function WorkPage() {
   return (
     <>
@@ -51,183 +68,239 @@ export default function WorkPage() {
         figure="goldKing"
         title={
           <>
-            Our own brand, <span className="text-gold">start to finish.</span>
+            Businesses we&apos;ve helped <span className="text-gold">look the part.</span>
           </>
         }
-        intro="Before we design for anyone else, we put ourselves through the same process. Here's how the Midas brand came together, from the first sketch of the crest to the full rollout."
+        intro="Real brands for real Botswana businesses. Here's what we made, and why."
       >
-        <dl className="rise mt-10 grid max-w-3xl gap-x-10 gap-y-3 text-[15px] sm:grid-cols-[auto_1fr]" style={{ animationDelay: "300ms" }}>
-          <dt className="font-bold text-gold">Client</dt>
-          <dd className="text-starlight">Midas Media Solutions</dd>
-          <dt className="font-bold text-gold">Services</dt>
-          <dd className="text-starlight">Identity, content, web</dd>
-          <dt className="font-bold text-gold">Line</dt>
-          <dd className="text-starlight">Consistent content. Stronger brands.</dd>
-        </dl>
+        <div className="rise mt-10 flex flex-wrap gap-3" style={{ animationDelay: "300ms" }}>
+          <a href="#munchie-munchie" className="btn btn--gold">Munchie Munchie</a>
+          <a href="#heritage-horizons" className="btn btn--cream">Heritage Horizons</a>
+        </div>
       </PageHeader>
 
-      {/* ───────── HERO IMAGE ───────── */}
-      <section className="bg-gold pb-24 pt-4 sm:pb-32">
+      {/* ───────── CLIENT: MUNCHIE MUNCHIE ───────── */}
+      <section id="munchie-munchie" className="scroll-mt-24 bg-mist pb-24 pt-20 text-navy sm:pb-32 sm:pt-28">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
-          <Reveal>
-            <figure className="overflow-hidden rounded-[2rem]">
-              <Image
-                src="/images/cover.webp"
-                alt="Midas cover banner reading Your Brand Partner, split diagonally in navy and gold"
-                width={2000}
-                height={754}
-                className="w-full"
-                priority
-              />
-            </figure>
-          </Reveal>
-
-          <div className="mt-20 grid gap-12 text-navy lg:grid-cols-2 lg:gap-20">
-            <Reveal>
-              <h2 className="font-display text-3xl leading-[1.08] sm:text-4xl">
-                The brief: look premium without looking stiff.
+          <div className="grid items-center gap-12 lg:grid-cols-12 lg:gap-16">
+            <Reveal className="lg:col-span-7">
+              <h2 className="font-display text-4xl leading-[1.05] sm:text-5xl">
+                Munchie Munchie: <span className="text-gold-deep">a brand you can order from.</span>
               </h2>
-              <p className="mt-6 text-lg font-medium leading-relaxed text-navy">
-                A design studio&apos;s brand is its first portfolio piece. It had to feel
-                valuable and trustworthy, worth paying for, while still having the energy
-                and humour of a studio that makes scroll-stopping content.
+              <p className="mt-8 max-w-xl text-lg leading-relaxed">
+                Munchie Munchie is food delivery on WhatsApp in Gaborone and Kgatleng. Say hi,
+                pick a restaurant, pay by card, and a local taxi brings it over. We built the
+                brand from the first sketch to launch.
+              </p>
+              <dl className="mt-8 grid gap-x-10 gap-y-3 text-[15px] sm:grid-cols-[auto_1fr]">
+                <dt className="font-bold text-gold-deep">Client</dt>
+                <dd>Munchie Munchie</dd>
+                <dt className="font-bold text-gold-deep">Services</dt>
+                <dd>Brand identity, motion, social content, print</dd>
+                <dt className="font-bold text-gold-deep">Line</dt>
+                <dd>Food delivery on WhatsApp.</dd>
+              </dl>
+            </Reveal>
+            <Reveal delay={120} className="lg:col-span-5">
+              <figure className="overflow-hidden rounded-[2rem]">
+                <Image
+                  src={`${MM}/mm-taxi.webp`}
+                  alt="An orange taxi with its boot open and a Munchie Munchie delivery bag inside, at sunset"
+                  width={928}
+                  height={1152}
+                  className="w-full"
+                  priority
+                />
+              </figure>
+            </Reveal>
+          </div>
+
+          <div className="mt-20 grid gap-12 lg:grid-cols-2 lg:gap-20">
+            <Reveal>
+              <h3 className="font-display text-3xl leading-[1.08] sm:text-4xl">
+                The brief: fast, local, impossible to miss.
+              </h3>
+              <p className="mt-6 text-lg font-medium leading-relaxed">
+                The whole business runs inside a chat. So the brand had to work as a tiny
+                WhatsApp picture first, then on bags, boxes and the boot of a taxi.
+                Playful and bold, warm reds and oranges, for everyone.
               </p>
             </Reveal>
             <Reveal delay={120}>
-              <h2 className="font-display text-3xl leading-[1.08] sm:text-4xl">
-                The idea: a classical king with modern attitude.
-              </h2>
-              <p className="mt-6 text-lg font-medium leading-relaxed text-navy">
-                The Midas myth gave us the gold. The classical world gave us the crest, the
-                lettering and the Greek key border. Then we broke the seriousness on purpose:
-                mirrored sports shades on a marble statue. That one detail is what people
-                remember.
+              <h3 className="font-display text-3xl leading-[1.08] sm:text-4xl">
+                The idea: an order with a bite out of it.
+              </h3>
+              <p className="mt-6 text-lg font-medium leading-relaxed">
+                The logo is a chat bubble with a bite taken out of the corner. Chat, then
+                munch. Custom stacked lettering sits inside it, and the bubble shrinks down to
+                a single M for the app icon and WhatsApp profile.
               </p>
             </Reveal>
           </div>
         </div>
       </section>
 
-      {/* ───────── IDENTITY ───────── */}
-      <section className="relative overflow-hidden bg-navy py-24 sm:py-32">
+      {/* ───────── MUNCHIE: IDENTITY ───────── */}
+      <section className="bg-navy py-24 text-starlight sm:py-32">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <Reveal>
-            <h2 className="max-w-3xl font-display text-4xl leading-[1.05] text-starlight sm:text-5xl">
-              The crest, the wordmark, <span className="text-gold">the colours.</span>
+            <h2 className="max-w-3xl font-display text-4xl leading-[1.05] sm:text-5xl">
+              The logo, the icon, <span className="text-gold">the warm kitchen.</span>
             </h2>
           </Reveal>
 
           <div className="mt-14 grid gap-5 lg:grid-cols-12">
-            <Reveal className="lg:col-span-5">
-              <div className="relative flex h-full items-center justify-center overflow-hidden rounded-[2rem] bg-navy-deep p-12">
-                <GreekKey className="absolute inset-0 text-navy-soft opacity-50" />
-                <Image
-                  src="/images/crest-badge.webp"
-                  alt="The Midas crest: a bearded king with a crown inside a Greek key circle"
-                  width={600}
-                  height={610}
-                  className="relative w-full max-w-xs"
-                />
+            <Reveal className="lg:col-span-7">
+              <div className="flex h-full items-center justify-center rounded-[2rem] p-12 sm:p-16" style={{ background: "#F8E9D2" }}>
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img src={`${MM}/mm-logo.svg`} alt="The Munchie Munchie logo: a bitten orange chat bubble with stacked lettering" className="w-full max-w-md" />
               </div>
             </Reveal>
-            <div className="grid gap-5 lg:col-span-7">
+            <div className="grid grid-cols-2 gap-5 lg:col-span-5">
               <Reveal delay={100}>
-                <div className="flex flex-col items-center justify-center gap-6 rounded-[2rem] bg-mist p-10 sm:flex-row sm:p-14">
-                  <Image src="/images/king-mark.png" alt="" width={510} height={852} className="h-28 w-auto" />
-                  <div>
-                    <Image
-                      src="/images/wordmark-navy.png"
-                      alt="Midas wordmark"
-                      width={724}
-                      height={178}
-                      className="h-14 w-auto sm:h-16"
-                    />
-                    <p className="mt-2 text-sm font-medium tracking-[0.22em] text-navy">MEDIA SOLUTIONS</p>
-                  </div>
+                <div className="flex aspect-square items-center justify-center rounded-[2rem] p-10" style={{ background: "#CC4E14" }}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={`${MM}/mm-logo-white.svg`} alt="The Munchie Munchie logo in white on orange" className="w-full" />
                 </div>
               </Reveal>
-              <Reveal delay={180}>
-                <div className="grid gap-3 sm:grid-cols-3">
-                  {palette.map((c) => (
-                    <div key={c.hex} className={`flex h-36 flex-col justify-end rounded-[1.5rem] p-5 ${c.className}`}>
-                      <p className="font-display text-lg">{c.name}</p>
-                      <p className="text-[15px] font-semibold">{c.hex}</p>
-                    </div>
-                  ))}
+              <Reveal delay={160}>
+                <div className="flex aspect-square items-center justify-center rounded-[2rem] p-10" style={{ background: "#5E331E" }}>
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  <img src={`${MM}/mm-icon.svg`} alt="The Munchie Munchie app icon: the bitten bubble with a single M" className="w-3/5" />
                 </div>
               </Reveal>
             </div>
           </div>
+
+          <Reveal delay={200}>
+            <div className="mt-5 grid grid-cols-2 gap-3 sm:grid-cols-4">
+              {mmPalette.map((c) => (
+                <div key={c.hex} className="flex h-36 flex-col justify-end rounded-[1.5rem] p-5" style={{ background: c.bg, color: c.fg }}>
+                  <p className="text-lg font-bold">{c.name}</p>
+                  <p className="text-[15px] font-semibold">{c.hex}</p>
+                </div>
+              ))}
+            </div>
+          </Reveal>
         </div>
       </section>
 
-      {/* ───────── CAMPAIGN ───────── */}
+      {/* ───────── MUNCHIE: IN USE ───────── */}
       <section className="bg-mist py-24 text-navy sm:py-32">
-        <div className="mx-auto grid max-w-7xl items-center gap-14 px-5 sm:px-8 lg:grid-cols-2 lg:gap-20">
-          <Reveal>
-            <figure className="overflow-hidden rounded-[2rem]">
-              <Image
-                src="/images/statue-poster.webp"
-                alt="Campaign poster: marble statue of a king wearing a gold crown and reflective sunglasses"
-                width={1400}
-                height={1400}
-                className="w-full"
-              />
-            </figure>
-          </Reveal>
-          <Reveal delay={120}>
-            <h2 className="font-display text-4xl leading-[1.05] sm:text-5xl">The poster that stops the scroll.</h2>
-            <p className="mt-6 text-lg leading-relaxed text-navy">
-              The launch poster puts everything in one frame: the giant wordmark behind, the
-              marble king in front, the crest as a sign-off and the brand line in plain sight.
-              Built square for social, it works just as well printed.
-            </p>
-          </Reveal>
-        </div>
-      </section>
-
-      {/* ───────── ROLLOUT ───────── */}
-      <section className="bg-gold py-24 text-navy sm:py-32">
         <div className="mx-auto max-w-7xl px-5 sm:px-8">
           <Reveal className="grid gap-6 lg:grid-cols-2 lg:items-end">
-            <div>
-              <h2 className="font-display text-4xl leading-[1.05] sm:text-5xl">One system, every screen.</h2>
-            </div>
-            <p className="max-w-md text-lg font-medium leading-relaxed text-navy lg:justify-self-end">
-              Same colours, same lettering, same king, whether it&apos;s a laptop homepage,
-              a tablet or a phone lock screen.
+            <h2 className="font-display text-4xl leading-[1.05] sm:text-5xl">Built for the bag and the chat.</h2>
+            <p className="max-w-md text-lg font-medium leading-relaxed lg:justify-self-end">
+              One bubble on every surface: takeaway bags, food boxes and the phone where every
+              order starts.
             </p>
           </Reveal>
-          <div className="mt-14 grid gap-5 lg:grid-cols-2">
+          <div className="mt-14 grid gap-5 md:grid-cols-3">
+            {mmInUse.map((p, i) => (
+              <Reveal key={p.src} delay={i * 80}>
+                <figure className="overflow-hidden rounded-[1.5rem]">
+                  <Image src={p.src} alt={p.alt} width={1131} height={588} className="aspect-[4/3] w-full object-cover" />
+                </figure>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ───────── MUNCHIE: LAUNCH ───────── */}
+      <section className="bg-gold py-24 text-navy sm:py-32">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+          <div className="grid items-center gap-14 lg:grid-cols-2 lg:gap-20">
             <Reveal>
               <figure className="overflow-hidden rounded-[2rem] bg-navy">
-                <Image
-                  src="/images/devices-gold.webp"
-                  alt="Midas branding on a laptop, tablet and phone with gold monstera leaves"
-                  width={1300}
-                  height={1271}
-                  className="w-full"
+                <video
+                  src={`${MM}/mm-launch.mp4`}
+                  poster={`${MM}/mm-launch-poster.webp`}
+                  className="aspect-square w-full"
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  aria-label="Munchie Munchie launch video: Hungry? Food delivery on WhatsApp."
                 />
               </figure>
             </Reveal>
-            <Reveal delay={120} className="flex flex-col gap-5">
-              <figure className="overflow-hidden rounded-[2rem] bg-navy">
-                <Image
-                  src="/images/devices-cover.webp"
-                  alt="Midas brand shown across laptop, tablet and phone screens"
-                  width={1400}
-                  height={713}
-                  className="w-full"
-                />
-              </figure>
-              <div className="flex-1 rounded-[2rem] bg-navy p-8 text-starlight sm:p-10">
+            <Reveal delay={120}>
+              <h2 className="font-display text-4xl leading-[1.05] sm:text-5xl">A launch video that ends in a chat.</h2>
+              <p className="mt-6 text-lg font-medium leading-relaxed">
+                Twenty seconds, one question: Hungry? The answer is a WhatsApp chat with your
+                favourite spots inside it, and the number to send hi to.
+              </p>
+              <div className="mt-10 rounded-[2rem] bg-navy p-8 text-starlight sm:p-10">
                 <h3 className="font-display text-2xl text-gold">What we delivered</h3>
                 <ul className="mt-6 grid gap-x-6 gap-y-3 text-[15px] sm:grid-cols-2">
-                  {deliverables.map((d) => (
+                  {mmDeliverables.map((d) => (
                     <li key={d}>{d}</li>
                   ))}
                 </ul>
               </div>
+            </Reveal>
+          </div>
+
+        </div>
+      </section>
+
+      {/* ───────── MUNCHIE: LAUNCH POSTS ───────── */}
+      <section className="bg-navy py-24 text-starlight sm:py-32">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+          <Reveal className="grid gap-6 lg:grid-cols-2 lg:items-end">
+            <h2 className="font-display text-4xl leading-[1.05] sm:text-5xl">
+              Tease, recruit, <span className="text-gold">then feed.</span>
+            </h2>
+            <p className="max-w-md text-lg leading-relaxed lg:justify-self-end">
+              The launch run in order: a teaser about the queue, two posts to sign up taxi
+              drivers, then the one that tells customers to say hi.
+            </p>
+          </Reveal>
+          <div className="mt-14 columns-2 gap-5 lg:columns-4">
+            {mmPosts.map((p, i) => (
+              <Reveal key={p.src} delay={i * 80} className="mb-5 break-inside-avoid">
+                <figure className="overflow-hidden rounded-[1.5rem]">
+                  <Image src={p.src} alt={p.alt} width={p.w} height={p.h} className="w-full" />
+                </figure>
+              </Reveal>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ───────── MUNCHIE: PRINT ───────── */}
+      <section className="bg-mist py-24 text-navy sm:py-32">
+        <div className="mx-auto max-w-7xl px-5 sm:px-8">
+          <Reveal className="grid gap-6 lg:grid-cols-2 lg:items-end">
+            <h2 className="font-display text-4xl leading-[1.05] sm:text-5xl">On paper, too.</h2>
+            <p className="max-w-md text-lg font-medium leading-relaxed lg:justify-self-end">
+              A5 flyers for customers and restaurants, and business cards with a QR code that
+              opens the chat.
+            </p>
+          </Reveal>
+          <div className="mt-14 grid gap-5 lg:grid-cols-2">
+            <Reveal>
+              <figure className="overflow-hidden rounded-[2rem]">
+                <Image
+                  src={`${MM}/mm-flyers.webp`}
+                  alt="Two Munchie Munchie A5 flyers: Hungry? Just WhatsApp us, and More orders. Zero drivers."
+                  width={1600}
+                  height={1280}
+                  className="aspect-[4/3] w-full object-cover"
+                />
+              </figure>
+            </Reveal>
+            <Reveal delay={120}>
+              <figure className="overflow-hidden rounded-[2rem]">
+                <Image
+                  src={`${MM}/mm-cards.webp`}
+                  alt="Munchie Munchie business cards, front and back, on a wooden table"
+                  width={1600}
+                  height={1067}
+                  className="aspect-[4/3] w-full object-cover"
+                />
+              </figure>
             </Reveal>
           </div>
         </div>
