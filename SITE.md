@@ -44,7 +44,7 @@
 - **Homepage engine** (`public/scrollcraft.js` and `app/scrollcraft.css`): the scroll-craft engine that drives the homepage scenes. Never edit these two files; change the homepage in `app/page.tsx` and its styles in `app/home.css`.
 - **The Midas touch** (`components/home/TouchStage.tsx`): the gilding effect in scene 3.
 - **The river** (`components/home/HomeEngine.tsx`): the gold progress channel on the right of the homepage, and the code that starts the engine.
-- **Homepage pictures** (`public/home/`): the marble hall, the king (`bust-marble-v2.webp`, the slightly-turned bust) and his gold version (`bust-gold-v2.webp`, made from the same picture so they line up exactly), the gold leaves, and the river video (`river.mp4`, plus a smaller `river-m.mp4` for phones). All generated with Magnific for this page. To swap the king, add both new pictures under **new file names** (e.g. `-v3`), exactly the same size, and point `app/page.tsx`, `components/PageHeader.tsx` and `components/home/TouchStage.tsx` at them. Don't overwrite the old files: Hostinger keeps images in its cache for a year, so a picture replaced under the same name keeps showing the old one.
+- **Homepage pictures** (`public/home/`): the marble hall, the king (`bust-marble-v3.webp`, the Moonlight king: Midas Gold crown, mirrored lenses) and his gold version (`bust-gold-v3.webp`, made from the same picture so they line up exactly), the gold leaves, and the river video (`river.mp4`, plus a smaller `river-m.mp4` for phones). All generated with Magnific for this page. To swap the king, add both new pictures under **new file names** (e.g. `-v4`), exactly the same size, and point `app/page.tsx`, `components/PageHeader.tsx` and `components/home/TouchStage.tsx` at them. Don't overwrite the old files: Hostinger keeps images in its cache for a year, so a picture replaced under the same name keeps showing the old one.
 - **Page header** (`components/PageHeader.tsx`): the top of About, Services, Work and Contact. Pick the figure with `figure="king" | "goldKing" | "leaves" | "crest"`.
 - **Closing block** (`components/ContactCTA.tsx`): the gold "Ready to look like you mean it?" close with the crest seal, at the end of About, Services and Work.
 - **Buttons**: one pill style for the whole site, in `app/globals.css` (`btn btn--gold`, `btn btn--navy`, `btn btn--cream` — the cream button is white/mist-on-navy).
@@ -66,7 +66,7 @@ Web-sized versions of your original files live in `public/images/`:
 - `crest-badge.webp`: the round crest with the Greek key border
 - `devices-gold.webp`, `devices-cover.webp`: laptop/tablet/phone mockups
 - `statue-poster.webp`: the marble king poster
-- `cover.webp`: the "Your Brand Partner" banner
+- `cover-v2.webp`: the "Your Brand Partner" banner (renamed so Hostinger's cache serves the Moonlight version)
 
 The original full-size files have been removed from the website (they were public and very large). Keep your masters in your design files, not in the site. The browser tab icon (`app/icon.png`) is the round crest.
 

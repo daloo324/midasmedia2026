@@ -5,8 +5,8 @@ import Image from "next/image";
 // slanted edge into the next section's colour.
 
 const figures = {
-  king: { src: "/home/bust-marble-v2.webp", w: 1100, h: 1524, alt: "A marble bust of a crowned king in mirrored sunglasses" },
-  goldKing: { src: "/home/bust-gold-v2.webp", w: 1100, h: 1524, alt: "The crowned king, turned to gold" },
+  king: { src: "/home/bust-marble-v3.webp", w: 1100, h: 1524, alt: "A marble bust of a crowned king in mirrored sunglasses" },
+  goldKing: { src: "/home/bust-gold-v3.webp", w: 1100, h: 1524, alt: "The crowned king, turned to gold" },
   leaves: { src: "/home/leaves.webp", w: 1400, h: 1073, alt: "Two gold monstera leaves" },
   crest: { src: "/images/crest-badge.webp", w: 600, h: 610, alt: "The Midas crest" },
 } as const;

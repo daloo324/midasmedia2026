@@ -36,7 +36,7 @@ export default function Home() {
             <div className="plane plane--bust" data-sc-parallax="0.35">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/home/bust-marble-v2.webp"
+                src="/home/bust-marble-v3.webp"
                 alt="A marble bust of a crowned king wearing mirrored sunglasses, standing in a dark hall"
                 width={1100}
                 height={1524}

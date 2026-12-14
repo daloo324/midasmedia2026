@@ -73,7 +73,7 @@ export const services = [
       "Print-ready files for your printer",
     ],
     goodFor: "Launches, promotions, events and anything with a deadline.",
-    image: "/images/cover.webp",
+    image: "/images/cover-v2.webp",
     imageAlt: "Midas cover banner reading Your Brand Partner, split diagonally in navy and gold",
     imageSize: [2000, 754],
   },
