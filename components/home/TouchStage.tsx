@@ -8,8 +8,8 @@ import { useEffect, useRef, useState } from "react";
 // him along a path too, so everyone reaches the moment. Past about 40% gilded (or near the end of
 // the scene) the gold floods him and the whole frame turns gold.
 
-const MARBLE = "/home/bust-marble-v2.webp";
-const GOLD = "/home/bust-gold-v2.webp";
+const MARBLE = "/home/bust-marble-v3.webp";
+const GOLD = "/home/bust-gold-v3.webp";
 const FLOOD_AT = 0.4;
 
 export function TouchStage({ sectionId }: { sectionId: string }) {
